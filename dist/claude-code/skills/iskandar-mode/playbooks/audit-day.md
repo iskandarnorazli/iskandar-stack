@@ -7,6 +7,7 @@
    - Diff against the issue's gate. Every gate line is met as written, or it is a finding.
    - No test weakened, skipped or deleted: `git diff --stat` over the test folders, and read each changed assertion.
    - Negative control: revert the fix, run the new test, see it fail.
+   - Security, parser, storage, and lifecycle diffs: verify standards-registry test coverage, multi-argument namespace symmetry, and twin-surface parity.
    - The commit message carries the evidence; a measurement carries its command.
    - Both platforms: the project's CI jobs, or its substitute.
    Log one decision row per branch: merged, fixed in a follow-up commit, or sent back with the reason.
